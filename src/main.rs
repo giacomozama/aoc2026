@@ -3,7 +3,7 @@ use std::{fmt::Display, fs::{metadata, read_to_string}};
 use crate::{
     day::Day,
     day_01::Day01,
-    // day_02::Day02,
+    day_02::Day02,
     // day_03::Day03,
     // day_04::Day04,
     // day_05::Day05,
@@ -18,7 +18,7 @@ use crate::{
 
 mod day;
 mod day_01;
-// mod day_02;
+mod day_02;
 // mod day_03;
 // mod day_04;
 // mod day_05;
@@ -47,7 +47,7 @@ fn run_day<DAY: Day>(input: &str) {
 fn run_day_number(number: u8, input: &str) {
     match number {
         1 => run_day::<Day01>(&input),
-        2 => {} // run_day::<Day02>(&input),
+        2 => run_day::<Day02>(&input),
         3 => {} // run_day::<Day03>(&input),
         4 => {} // run_day::<Day04>(&input),
         5 => {} // run_day::<Day05>(&input),
