@@ -1,11 +1,11 @@
-use std::{fmt::Display, fs::{metadata, read_to_string}};
+use std::fs::{metadata, read_to_string};
 
 use crate::{
     day::Day,
     day_01::Day01,
     day_02::Day02,
-    // day_03::Day03,
-    // day_04::Day04,
+    day_03::Day03,
+    day_04::Day04,
     // day_05::Day05,
     // day_06::Day06,
     // day_07::Day07,
@@ -19,8 +19,8 @@ use crate::{
 mod day;
 mod day_01;
 mod day_02;
-// mod day_03;
-// mod day_04;
+mod day_03;
+mod day_04;
 // mod day_05;
 // mod day_06;
 // mod day_07;
@@ -48,12 +48,12 @@ fn run_day_number(number: u8, input: &str) {
     match number {
         1 => run_day::<Day01>(&input),
         2 => run_day::<Day02>(&input),
-        3 => {} // run_day::<Day03>(&input),
-        4 => {} // run_day::<Day04>(&input),
-        5 => {} // run_day::<Day05>(&input),
-        6 => {} // run_day::<Day06>(&input),
-        7 => {} // run_day::<Day07>(&input),
-        8 => {} // run_day::<Day08>(&input),
+        3 => run_day::<Day03>(&input),
+        4 => run_day::<Day04>(&input),
+        5 => {}  // run_day::<Day05>(&input),
+        6 => {}  // run_day::<Day06>(&input),
+        7 => {}  // run_day::<Day07>(&input),
+        8 => {}  // run_day::<Day08>(&input),
         9 => {}  // run_day::<Day09>(&input),
         10 => {} // run_day::<Day10>(&input),
         11 => {} // run_day::<Day11>(&input),
