@@ -46,7 +46,10 @@ impl Day for Day03 {
             for y in 0..n {
                 for d in 2..(n - x.max(y)) {
                     for s in 1..d {
-                        if input[y][x + s] && input[y + d - s][x] && input[y + s][x + d] && input[y + d][x + d - s]
+                        if input[y][x + s]
+                            && input[y + d - s][x]
+                            && input[y + s][x + d]
+                            && input[y + d][x + d - s]
                         {
                             ans += 1;
                         }

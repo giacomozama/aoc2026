@@ -58,5 +58,5 @@ fn solve_for(barcode: &Vec<char>) -> u32 {
         best = l;
     }
 
-    return best as u32;
+    best as u32
 }
